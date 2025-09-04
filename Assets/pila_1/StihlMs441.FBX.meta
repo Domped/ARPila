@@ -1,0 +1,386 @@
+fileFormatVersion: 2
+guid: 1b11f48ada28daa438896a02849face0
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: Stihl Blade
+    100002: Stihl Brake
+    100004: Stihl Candle
+    100006: Stihl Chain
+    100008: Stihl Chain Base
+    100010: Stihl Chain_MeshPart0
+    100012: Stihl Chain_MeshPart1
+    100014: Stihl Cover 01
+    100016: Stihl Cover 02
+    100018: Stihl Cover 03
+    100020: Stihl Cover Bottom
+    100022: Stihl Cover Side R
+    100024: Stihl Detail 01
+    100026: Stihl Engine
+    100028: Stihl Engine Cap
+    100030: Stihl Filter
+    100032: Stihl Handle
+    100034: Stihl Handle Buttons
+    100036: Stihl Handle Piipe
+    100038: Stihl Handle Start
+    100040: Stihl Handle Start Nut
+    100042: Stihl Helix
+    100044: Stihl Lable
+    100046: Stihl Logo
+    100048: Stihl Logo Part
+    100050: Stihl Low Pipe
+    100052: Stihl Metal Brake
+    100054: Stihl Metal Tank
+    100056: Stihl Mount
+    100058: Stihl Mount Side
+    100060: Stihl Nuts
+    100062: Stihl Plastic Tank
+    100064: Stihl R
+    100066: Stihl Right Handle Base
+    100068: Stihl Right Handle Up
+    100070: Stihl Side Cover
+    100072: Stihl Side Cover 02
+    100074: Stihl Side Nuts
+    100076: Stihl Side Screw
+    100078: Stihl Stopper 01
+    100080: Stihl Stopper 02
+    100082: Stihl Switcher
+    100084: Stihl Under Cover
+    100086: Stihl Up Cover Cap
+    100088: //RootNode
+    400000: Stihl Blade
+    400002: Stihl Brake
+    400004: Stihl Candle
+    400006: Stihl Chain
+    400008: Stihl Chain Base
+    400010: Stihl Chain_MeshPart0
+    400012: Stihl Chain_MeshPart1
+    400014: Stihl Cover 01
+    400016: Stihl Cover 02
+    400018: Stihl Cover 03
+    400020: Stihl Cover Bottom
+    400022: Stihl Cover Side R
+    400024: Stihl Detail 01
+    400026: Stihl Engine
+    400028: Stihl Engine Cap
+    400030: Stihl Filter
+    400032: Stihl Handle
+    400034: Stihl Handle Buttons
+    400036: Stihl Handle Piipe
+    400038: Stihl Handle Start
+    400040: Stihl Handle Start Nut
+    400042: Stihl Helix
+    400044: Stihl Lable
+    400046: Stihl Logo
+    400048: Stihl Logo Part
+    400050: Stihl Low Pipe
+    400052: Stihl Metal Brake
+    400054: Stihl Metal Tank
+    400056: Stihl Mount
+    400058: Stihl Mount Side
+    400060: Stihl Nuts
+    400062: Stihl Plastic Tank
+    400064: Stihl R
+    400066: Stihl Right Handle Base
+    400068: Stihl Right Handle Up
+    400070: Stihl Side Cover
+    400072: Stihl Side Cover 02
+    400074: Stihl Side Nuts
+    400076: Stihl Side Screw
+    400078: Stihl Stopper 01
+    400080: Stihl Stopper 02
+    400082: Stihl Switcher
+    400084: Stihl Under Cover
+    400086: Stihl Up Cover Cap
+    400088: //RootNode
+    2300000: Stihl Blade
+    2300002: Stihl Brake
+    2300004: Stihl Candle
+    2300006: Stihl Chain Base
+    2300008: Stihl Chain_MeshPart0
+    2300010: Stihl Chain_MeshPart1
+    2300012: Stihl Cover 01
+    2300014: Stihl Cover 02
+    2300016: Stihl Cover 03
+    2300018: Stihl Cover Bottom
+    2300020: Stihl Cover Side R
+    2300022: Stihl Detail 01
+    2300024: Stihl Engine
+    2300026: Stihl Engine Cap
+    2300028: Stihl Filter
+    2300030: Stihl Handle
+    2300032: Stihl Handle Buttons
+    2300034: Stihl Handle Piipe
+    2300036: Stihl Handle Start
+    2300038: Stihl Handle Start Nut
+    2300040: Stihl Helix
+    2300042: Stihl Lable
+    2300044: Stihl Logo
+    2300046: Stihl Logo Part
+    2300048: Stihl Low Pipe
+    2300050: Stihl Metal Brake
+    2300052: Stihl Metal Tank
+    2300054: Stihl Mount
+    2300056: Stihl Mount Side
+    2300058: Stihl Nuts
+    2300060: Stihl Plastic Tank
+    2300062: Stihl R
+    2300064: Stihl Right Handle Base
+    2300066: Stihl Right Handle Up
+    2300068: Stihl Side Cover
+    2300070: Stihl Side Cover 02
+    2300072: Stihl Side Nuts
+    2300074: Stihl Side Screw
+    2300076: Stihl Stopper 01
+    2300078: Stihl Stopper 02
+    2300080: Stihl Switcher
+    2300082: Stihl Under Cover
+    2300084: Stihl Up Cover Cap
+    3300000: Stihl Blade
+    3300002: Stihl Brake
+    3300004: Stihl Candle
+    3300006: Stihl Chain Base
+    3300008: Stihl Chain_MeshPart0
+    3300010: Stihl Chain_MeshPart1
+    3300012: Stihl Cover 01
+    3300014: Stihl Cover 02
+    3300016: Stihl Cover 03
+    3300018: Stihl Cover Bottom
+    3300020: Stihl Cover Side R
+    3300022: Stihl Detail 01
+    3300024: Stihl Engine
+    3300026: Stihl Engine Cap
+    3300028: Stihl Filter
+    3300030: Stihl Handle
+    3300032: Stihl Handle Buttons
+    3300034: Stihl Handle Piipe
+    3300036: Stihl Handle Start
+    3300038: Stihl Handle Start Nut
+    3300040: Stihl Helix
+    3300042: Stihl Lable
+    3300044: Stihl Logo
+    3300046: Stihl Logo Part
+    3300048: Stihl Low Pipe
+    3300050: Stihl Metal Brake
+    3300052: Stihl Metal Tank
+    3300054: Stihl Mount
+    3300056: Stihl Mount Side
+    3300058: Stihl Nuts
+    3300060: Stihl Plastic Tank
+    3300062: Stihl R
+    3300064: Stihl Right Handle Base
+    3300066: Stihl Right Handle Up
+    3300068: Stihl Side Cover
+    3300070: Stihl Side Cover 02
+    3300072: Stihl Side Nuts
+    3300074: Stihl Side Screw
+    3300076: Stihl Stopper 01
+    3300078: Stihl Stopper 02
+    3300080: Stihl Switcher
+    3300082: Stihl Under Cover
+    3300084: Stihl Up Cover Cap
+    4300000: Stihl Right Handle Up
+    4300002: Stihl Side Screw
+    4300004: Stihl Plastic Tank
+    4300006: Stihl Handle Buttons
+    4300008: Stihl R
+    4300010: Stihl Cover Side R
+    4300012: Stihl Side Nuts
+    4300014: Stihl Handle
+    4300016: Stihl Cover 03
+    4300018: Stihl Cover 01
+    4300020: Stihl Engine Cap
+    4300022: Stihl Metal Tank
+    4300024: Stihl Side Cover
+    4300026: Stihl Metal Brake
+    4300028: Stihl Chain Base
+    4300030: Stihl Mount Side
+    4300032: Stihl Brake
+    4300034: Stihl Handle Start
+    4300036: Stihl Under Cover
+    4300038: Stihl Engine
+    4300040: Stihl Candle
+    4300042: Stihl Cover 02
+    4300044: Stihl Mount
+    4300046: Stihl Filter
+    4300048: Stihl Helix
+    4300050: Stihl Detail 01
+    4300052: Stihl Side Cover 02
+    4300054: Stihl Nuts
+    4300056: Stihl Up Cover Cap
+    4300058: Stihl Switcher
+    4300060: Stihl Stopper 01
+    4300062: Stihl Chain_MeshPart0
+    4300064: Stihl Chain_MeshPart1
+    4300066: Stihl Stopper 02
+    4300068: Stihl Handle Piipe
+    4300070: Stihl Blade
+    4300072: Stihl Low Pipe
+    4300074: Stihl Handle Start Nut
+    4300076: Stihl Logo
+    4300078: Stihl Logo Part
+    4300080: Stihl Lable
+    4300082: Stihl Right Handle Base
+    4300084: Stihl Cover Bottom
+    2186277476908879412: ImportLogs
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stihl_Black_Metal
+    second: {fileID: 2100000, guid: d47d59da4ddbba547b7537c18178f70a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stihl_Black_Metal_02
+    second: {fileID: 2100000, guid: 7752dcc37a7dcb2409baf8ffdebd0c51, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stihl_Black_Plastic
+    second: {fileID: 2100000, guid: 80bff764f4d67a3429d341589332ae96, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stihl_Black_Rubber
+    second: {fileID: 2100000, guid: 85ab7472a20d61b488cbfe1857f2a00a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stihl_Brake_Metal
+    second: {fileID: 2100000, guid: 946a2d57ab6a92349847c116655343d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stihl_Chain_Base
+    second: {fileID: 2100000, guid: 864423f963a917042a629302264fe147, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stihl_Chain_Metal_01
+    second: {fileID: 2100000, guid: 15439b604eb34ac4592f3b382b179b4b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stihl_Lable
+    second: {fileID: 2100000, guid: d0155356e9e8579418682917f11dbbac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stihl_Metal_01
+    second: {fileID: 2100000, guid: f45e72c17fb5e284da8be0682acd83fd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stihl_Metal_03
+    second: {fileID: 2100000, guid: defbfc8f70bc8e145af330523c39763c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stihl_Metal_Alum
+    second: {fileID: 2100000, guid: e5a5f4ec2fdda9144b5c1a3a24c30d7c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stihl_Orange_Plastic
+    second: {fileID: 2100000, guid: 2728ad5236e4abd4ca08b2745078ca1e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stihl_Tank_Plastic
+    second: {fileID: 2100000, guid: 50575bd6dcc0ff043825e0804c50bc05, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stihl_White_Metal
+    second: {fileID: 2100000, guid: b625a24f6a331c143bb060de7f365a78, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stihl_White_Plastic
+    second: {fileID: 2100000, guid: 53f3e372ed38c5f428528f5332ce4cc6, type: 2}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 1
+    hasPreviousCalculatedGlobalScale: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

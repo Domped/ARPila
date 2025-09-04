@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 963aaa1ae868b0140b6456db09120440, type: 3}
+  m_Name: Settings
+  m_EditorClassIdentifier: 
+  LicenseKey: TOLTTEjxy1BQkHNh0FD3MklVE24U1IiHmGb7N3zQ5WdIwON6fM30NzOB6nE5k7dVesb6e2jOrnZzgaw3ZMLzYWzRy3Bw6uQ3M5KsN2XK43Bn0OVmK5nbbivB9Xttz+VcbdCiL1KB428nwPB3eo3BR1nK7HQrj6J2c43jZWvQrnR70+l5aIHdOSvV4Wdgwu5heoG6TivB4WZgwKJIJYHweWjX5np7zvM3M/iiYmDN5Hp+0KI5K87hdiv+rDds2/B8e8bUfGTG02FozvA3M831eWWPonx67+92aM+iL2/C7GZs3qxuK8H1e23P5Vxt0KIvUoHjbyfA8Hd6jcFHWcrsdCv+rDd/wvJ8aM30ZiuZ2zdrwvN8aoHdOSvT7HR9xe9nZNCiL1KB4Xtt0e98bYHdOSvG+GVg0eVBYM7lRn3C7WUrme5gZc+sN2DQzHpqwuw3M8XheXrG/TlygeJgZ8fscEDH8zcz+KJ2c43jZWvQrnR70+l5aIHdOSvV4Wdgwu5heoG6TivB4WZgwKJIJYHweWjX5np7zvM3M/iifGbQokglgeVtecrycF3K7XBa1+F4eYG6e3zP7DkryvNZZsDheSuZ5nRl0OVoVN7M48NVjeFwzZXTqftJAzmWVbUn8gqbTH1I2ly5xfPiBlofnR58ulrSTJ7AiaZNyi04EiMNVy3h/m7qQbZX1dpEaLZbBfwZ7IemZ8e9XfrR6OoLZiztdDdy8xp/BDPonzqHP+H+GpItiz9W602NsbOJQY2/09Vt+t+7FJHMzDu0ErARj8ZJUmOuTNSjPN6yL6nHEeCyHhJ/BCkQkb3lOlBMaMHvILe8Ef5JDGpCrnKHG645BEiNOZiV/jm+FZvBi0L5ItLnUQv62K+pnXjM6pXKg84FLKQUoosvFu6uw34jJzUSqWs0ai/rqR3kJZYM05dAOo6CV7HYf1dl3RUJo4AV
+  GizmoConfig:
+    ImageTarget:
+      EnableImageFile: 1
+      EnableTargetDataFile: 1
+      EnableTarget: 1
+    ObjectTarget:
+      Enable: 1
+  GlobalCloudRecognizerServiceConfig:
+    ServerAddress: 
+    APIKey: 
+    APISecret: 
+    CloudRecognizerAppID: 
